@@ -1,0 +1,74 @@
+.a_hover{
+    border-radius: 10px;
+}
+.a_hover:hover{
+background-color: darkcyan;
+border-radius: 10px;
+color: white !important;
+transition: .5s ease;
+}
+.about_text{
+    text-align: justify;
+}
+.all-clients{
+    transition: .2s ease;
+}
+.all-clients:hover{
+transform: translatey(-5px);
+filter: drop-shadow(2px 2px 5px rgb(30, 167, 167));
+}
+.progress{
+    margin-bottom: 10px;
+    height: 35px !important;
+}
+.progress-bar{
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+    color: black !important;
+}
+.skill-1{
+    width: 95%;
+    /* color: black; */
+}
+.skill-2{
+    width: 90%;
+}
+.skill-3{
+    width: 85%;
+}
+.skill-4{
+    width: 90%;
+}
+.skill-5{
+    width: 100%;
+}
+.service_icons{
+    font-size: 30px;
+    color: darkviolet;
+    background-color:rgb(226, 203, 243);
+    padding: 5px;
+    border-radius: 8px;
+    transition: .4s ease;
+}
+.card_hover{
+    transition: .4s ease;
+}
+.card_hover:hover{
+    filter: drop-shadow(3px 3px 8px rgb(238, 159, 238));
+}
+.card_hover:hover .service_icons{
+background-color: rgb(186, 74, 235);
+color: white;
+}
+.anchor{
+    color: darkviolet;
+    text-decoration: none;
+}
+.bi-arrow-right-short{
+    color: darkviolet;
+    transition: .4s ease;
+}
+.card_hover:hover .bi-arrow-right-short{
+    transform: translatex(5px);
+}
